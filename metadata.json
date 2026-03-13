@@ -1,0 +1,5 @@
+{
+  "name": "Somatic Manifold",
+  "description": "A PhD-level interactive WebGL experience driven by facial tracking, featuring raymarched gyroids and atmospheric scattering.",
+  "requestFramePermissions": ["camera"]
+}
